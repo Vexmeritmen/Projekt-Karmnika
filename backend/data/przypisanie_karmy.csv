@@ -1,0 +1,474 @@
+﻿nr,latin_name,polish_name,blok,karma
+1,Oxyura leucocephala,sterniczka,1,Słonecznik
+2,Cygnus olor,łabędź niemy,1,Słonecznik
+3,Cygnus columbianus,łabędź czarnodzioby,1,Słonecznik
+4,Cygnus cygnus,łabędź krzykliwy,1,Słonecznik
+5,Branta bernicla,bernikla obrożna,1,Słonecznik
+6,Branta ruficollis,bernikla rdzawoszyja,1,Słonecznik
+7,Branta canadensis,bernikla kanadyjska,1,Słonecznik
+8,Branta leucopsis,bernikla białolica,1,Słonecznik
+9,Anser anser,gęgawa,1,Słonecznik
+10,Anser erythropus,gęś mała,1,Słonecznik
+11,Anser albifrons,gęś białoczelna,1,Słonecznik
+12,Anser serrirostris,gęś tundrowa,1,Słonecznik
+13,Anser brachyrhynchus,gęś krótkodzioba,1,Słonecznik
+14,Anser fabalis,gęś zbożowa,1,Słonecznik
+15,Aix galericulata,mandarynka,1,Słonecznik
+16,Alopochen aegyptiaca,gęsiówka egipska,1,Słonecznik
+17,Tadorna tadorna,ohar,1,Słonecznik
+18,Tadorna ferruginea,kazarka rdzawa,1,Słonecznik
+19,Clangula hyemalis,lodówka,1,Słonecznik
+20,Polysticta stelleri,birginiak,1,Słonecznik
+21,Somateria spectabilis,turkan,1,Słonecznik
+22,Somateria mollissima,edredon,1,Słonecznik
+23,Histrionicus histrionicus,kamieniuszka,1,Słonecznik
+24,Melanitta nigra,markaczka,1,Słonecznik
+25,Melanitta americana,markaczka amerykańska,1,Słonecznik
+26,Melanitta fusca,uhla,1,Słonecznik
+27,Melanitta stejnegeri,uhla azjatycka,1,Słonecznik
+28,Bucephala clangula,gągoł,1,Słonecznik
+29,Mergellus albellus,bielaczek,1,Słonecznik
+30,Mergus serrator,szlachar,1,Słonecznik
+31,Mergus merganser,nurogęś,1,Słonecznik
+32,Netta rufina,hełmiatka,1,Słonecznik
+33,Aythya nyroca,podgorzałka,1,Słonecznik
+34,Aythya ferina,głowienka,1,Słonecznik
+35,Aythya collaris,czerniczka,1,Słonecznik
+36,Aythya fuligula,czernica,1,Słonecznik
+37,Aythya affinis,ogorzałka mała,1,Słonecznik
+38,Aythya marila,ogorzałka,1,Słonecznik
+39,Sibirionetta formosa,bajkałówka,1,Słonecznik
+40,Spatula querquedula,cyranka,1,Słonecznik
+41,Spatula discors,cyranka modroskrzydła,1,Słonecznik
+42,Spatula clypeata,płaskonos,1,Słonecznik
+43,Mareca strepera,krakwa,1,Słonecznik
+44,Mareca penelope,świstun,1,Słonecznik
+45,Mareca americana,świstun amerykański,1,Słonecznik
+46,Anas platyrhynchos,krzyżówka,1,Słonecznik
+47,Anas acuta,rożeniec,1,Słonecznik
+48,Anas crecca,cyraneczka,1,Słonecznik
+49,Tetrastes bonasia,jarząbek,1,Słonecznik
+50,Lagopus lagopus,pardwa mszarna,1,Słonecznik
+51,Tetrao urogallus,głuszec,2,Proso
+52,Lyrurus tetrix,cietrzew,2,Proso
+53,Perdix perdix,kuropatwa,2,Proso
+54,Phasianus colchicus,bażant,2,Proso
+55,Coturnix coturnix,przepiórka,2,Proso
+56,Phoenicopterus roseus,flaming różowy,2,Proso
+57,Tachybaptus ruficollis,perkozek,2,Proso
+58,Podilymbus podiceps,perkoz grubodzioby,2,Proso
+59,Podiceps auritus,perkoz rogaty,2,Proso
+60,Podiceps grisegena,perkoz rdzawoszyi,2,Proso
+61,Podiceps cristatus,perkoz dwuczuby,2,Proso
+62,Podiceps nigricollis,zausznik,2,Proso
+63,Otis tarda,drop,2,Proso
+64,Chlamydotis macqueenii,hubara arabska,2,Proso
+65,Tetrax tetrax,strepet,2,Proso
+66,Cuculus canorus,kukułka,2,Proso
+67,Syrrhaptes paradoxus,pustynnik,2,Proso
+68,Streptopelia orientalis,turkawka wschodnia,2,Proso
+69,Streptopelia turtur,turkawka,2,Proso
+70,Streptopelia decaocto,sierpówka,2,Proso
+71,Columba palumbus,grzywacz,2,Proso
+72,Columba livia,gołąb miejski,2,Proso
+73,Columba oenas,siniak,2,Proso
+74,Antigone canadensis,żuraw kanadyjski,2,Proso
+75,Grus virgo,żuraw stepowy,2,Proso
+76,Grus grus,żuraw,2,Proso
+77,Rallus aquaticus,wodnik,2,Proso
+78,Crex crex,derkacz,2,Proso
+79,Porzana porzana,kropiatka,2,Proso
+80,Gallinula chloropus,kokoszka,2,Proso
+81,Fulica atra,łyska,2,Proso
+82,Zapornia parva,zielonka,2,Proso
+83,Zapornia pusilla,karliczka,2,Proso
+84,Burhinus oedicnemus,kulon,2,Proso
+85,Recurvirostra avosetta,szablodziób,2,Proso
+86,Himantopus himantopus,szczudłak,2,Proso
+87,Haematopus ostralegus,ostrygojad,2,Proso
+88,Pluvialis squatarola,siewnica,2,Proso
+89,Pluvialis apricaria,siewka złota,2,Proso
+90,Pluvialis dominica,siewka szara,2,Proso
+91,Pluvialis fulva,siewka złotawa,2,Proso
+92,Eudromias morinellus,mornel,2,Proso
+93,Charadrius hiaticula,sieweczka obrożna,2,Proso
+94,Thinornis dubius,sieweczka rzeczna,2,Proso
+95,Vanellus vanellus,czajka,2,Proso
+96,Vanellus spinosus,czajka szponiasta,2,Proso
+97,Vanellus gregarius,czajka towarzyska,2,Proso
+98,Vanellus leucurus,czajka stepowa,2,Proso
+99,Anarhynchus asiaticus,sieweczka długonoga,2,Proso
+100,Anarhynchus leschenaultii,sieweczka pustynna,2,Proso
+101,Anarhynchus alexandrinus,sieweczka morska,3,Kule tłuszczowe
+102,Numenius phaeopus,kulik mniejszy,3,Kule tłuszczowe
+103,Numenius arquata,kulik wielki,3,Kule tłuszczowe
+104,Limosa lapponica,szlamnik,3,Kule tłuszczowe
+105,Limosa limosa,rycyk,3,Kule tłuszczowe
+106,Limnodromus scolopaceus,szlamiec długodzioby,3,Kule tłuszczowe
+107,Lymnocryptes minimus,bekasik,3,Kule tłuszczowe
+108,Scolopax rusticola,słonka,3,Kule tłuszczowe
+109,Gallinago media,dubelt,3,Kule tłuszczowe
+110,Gallinago gallinago,kszyk,3,Kule tłuszczowe
+111,Xenus cinereus,terekia,3,Kule tłuszczowe
+112,Actitis hypoleucos,brodziec piskliwy,3,Kule tłuszczowe
+113,Actitis macularius,brodziec plamisty,3,Kule tłuszczowe
+114,Phalaropus fulicarius,płatkonóg płaskodzioby,3,Kule tłuszczowe
+115,Phalaropus lobatus,płatkonóg szydłodzioby,3,Kule tłuszczowe
+116,Tringa ochropus,samotnik,3,Kule tłuszczowe
+117,Tringa stagnatilis,brodziec pławny,3,Kule tłuszczowe
+118,Tringa glareola,łęczak,3,Kule tłuszczowe
+119,Tringa totanus,krwawodziób,3,Kule tłuszczowe
+120,Tringa flavipes,brodziec żółtonogi,3,Kule tłuszczowe
+121,Tringa erythropus,brodziec śniady,3,Kule tłuszczowe
+122,Tringa nebularia,kwokacz,3,Kule tłuszczowe
+123,Tringa melanoleuca,brodziec piegowaty,3,Kule tłuszczowe
+124,Arenaria interpres,kamusznik,3,Kule tłuszczowe
+125,Calidris canutus,biegus rdzawy,3,Kule tłuszczowe
+126,Calidris tenuirostris,biegus wielki,3,Kule tłuszczowe
+127,Calidris pugnax,batalion,3,Kule tłuszczowe
+128,Calidris acuminata,biegus ostrosterny,3,Kule tłuszczowe
+129,Calidris falcinellus,biegus płaskodzioby,3,Kule tłuszczowe
+130,Calidris ferruginea,biegus krzywodzioby,3,Kule tłuszczowe
+131,Calidris temminckii,biegus mały,3,Kule tłuszczowe
+132,Calidris subruficollis,biegus płowy,3,Kule tłuszczowe
+133,Calidris alba,piaskowiec,3,Kule tłuszczowe
+134,Calidris alpina,biegus zmienny,3,Kule tłuszczowe
+135,Calidris maritima,biegus morski,3,Kule tłuszczowe
+136,Calidris bairdii,biegus długoskrzydły,3,Kule tłuszczowe
+137,Calidris melanotos,biegus arktyczny,3,Kule tłuszczowe
+138,Calidris pusilla,biegus tundrowy,3,Kule tłuszczowe
+139,Calidris minuta,biegus malutki,3,Kule tłuszczowe
+140,Calidris minutilla,biegus karłowaty,3,Kule tłuszczowe
+141,Calidris fuscicollis,biegus białorzytny,3,Kule tłuszczowe
+142,Glareola nordmanni,żwirowiec stepowy,3,Kule tłuszczowe
+143,Glareola pratincola,żwirowiec łąkowy,3,Kule tłuszczowe
+144,Stercorarius parasiticus,wydrzyk ostrosterny,3,Kule tłuszczowe
+145,Stercorarius longicaudus,wydrzyk długosterny,3,Kule tłuszczowe
+146,Stercorarius pomarinus,wydrzyk tęposterny,3,Kule tłuszczowe
+147,Stercorarius skua,wydrzyk wielki,3,Kule tłuszczowe
+148,Fratercula arctica,maskonur,3,Kule tłuszczowe
+149,Cepphus grylle,nurnik,3,Kule tłuszczowe
+150,Alca torda,alka,3,Kule tłuszczowe
+151,Alle alle,alczyk,4,Orzechy
+152,Uria lomvia,nurzyk polarny,4,Orzechy
+153,Uria aalge,nurzyk,4,Orzechy
+154,Sternula albifrons,rybitwa białoczelna,4,Orzechy
+155,Hydroprogne caspia,rybitwa wielkodzioba,4,Orzechy
+156,Gelochelidon nilotica,rybitwa krótkodzioba,4,Orzechy
+157,Chlidonias hybrida,rybitwa białowąsa,4,Orzechy
+158,Chlidonias leucopterus,rybitwa białoskrzydła,4,Orzechy
+159,Chlidonias niger,rybitwa czarna,4,Orzechy
+160,Thalasseus sandvicensis,rybitwa czubata,4,Orzechy
+161,Sterna paradisaea,rybitwa popielata,4,Orzechy
+162,Sterna hirundo,rybitwa rzeczna,4,Orzechy
+163,Sterna dougallii,rybitwa różowa,4,Orzechy
+164,Hydrocoloeus minutus,mewa mała,4,Orzechy
+165,Rhodostethia rosea,mewa różowa,4,Orzechy
+166,Rissa tridactyla,mewa trójpalczasta,4,Orzechy
+167,Xema sabini,mewa obrożna,4,Orzechy
+168,Pagophila eburnea,mewa modrodzioba,4,Orzechy
+169,Chroicocephalus genei,mewa cienkodzioba,4,Orzechy
+170,Chroicocephalus ridibundus,śmieszka,4,Orzechy
+171,Leucophaeus atricilla,mewa karaibska,4,Orzechy
+172,Ichthyaetus ichthyaetus,orlica,4,Orzechy
+173,Ichthyaetus audouinii,mewa śródziemnomorska,4,Orzechy
+174,Ichthyaetus melanocephalus,mewa czarnogłowa,4,Orzechy
+175,Larus delawarensis,mewa delawarska,4,Orzechy
+176,Larus canus,mewa siwa,4,Orzechy
+177,Larus cachinnans,mewa białogłowa,4,Orzechy
+178,Larus smithsonianus,mewa popielata,4,Orzechy
+179,Larus argentatus,mewa srebrzysta,4,Orzechy
+180,Larus michahellis,mewa romańska,4,Orzechy
+181,Larus marinus,mewa siodłata,4,Orzechy
+182,Larus hyperboreus,mewa blada,4,Orzechy
+183,Larus fuscus,mewa żółtonoga,4,Orzechy
+184,Larus schistisagus,mewa ochocka,4,Orzechy
+185,Larus glaucoides,mewa polarna,4,Orzechy
+186,Gavia stellata,nur rdzawoszyi,4,Orzechy
+187,Gavia immer,lodowiec,4,Orzechy
+188,Gavia adamsii,nur białodzioby,4,Orzechy
+189,Gavia pacifica,nur pacyficzny,4,Orzechy
+190,Gavia arctica,nur czarnoszyi,4,Orzechy
+191,Hydrobates pelagicus,nawałnik burzowy,4,Orzechy
+192,Hydrobates leucorhous,nawałnik duży,4,Orzechy
+193,Fulmarus glacialis,fulmar,4,Orzechy
+194,Calonectris diomedea,burzyk żółtodzioby,4,Orzechy
+195,Ardenna grisea,burzyk szary,4,Orzechy
+196,Puffinus puffinus,burzyk północny,4,Orzechy
+197,Ciconia nigra,bocian czarny,4,Orzechy
+198,Ciconia ciconia,bocian biały,4,Orzechy
+199,Morus bassanus,głuptak,4,Orzechy
+200,Sula leucogaster,głuptak białobrzuchy,4,Orzechy
+201,Microcarbo pygmaeus,kormoran mały,5,Suszone owoce
+202,Gulosus aristotelis,kormoran czubaty,5,Suszone owoce
+203,Phalacrocorax carbo,kormoran,5,Suszone owoce
+204,Plegadis falcinellus,ibis kasztanowaty,5,Suszone owoce
+205,Platalea leucorodia,warzęcha,5,Suszone owoce
+206,Pelecanus onocrotalus,pelikan różowy,5,Suszone owoce
+207,Pelecanus crispus,pelikan kędzierzawy,5,Suszone owoce
+208,Botaurus stellaris,bąk,5,Suszone owoce
+209,Botaurus minutus,bączek,5,Suszone owoce
+210,Egretta garzetta,czapla nadobna,5,Suszone owoce
+211,Nycticorax nycticorax,ślepowron,5,Suszone owoce
+212,Ardeola ralloides,czapla modronosa,5,Suszone owoce
+213,Ardea alba,czapla biała,5,Suszone owoce
+214,Ardea ibis,czapla złotawa,5,Suszone owoce
+215,Ardea purpurea,czapla purpurowa,5,Suszone owoce
+216,Ardea cinerea,czapla siwa,5,Suszone owoce
+217,Caprimulgus europaeus,lelek,5,Suszone owoce
+218,Tachymarptis melba,jerzyk alpejski,5,Suszone owoce
+219,Apus apus,jerzyk,5,Suszone owoce
+220,Apus pallidus,jerzyk blady,5,Suszone owoce
+221,Tyto alba,płomykówka,5,Suszone owoce
+222,Aegolius funereus,włochatka,5,Suszone owoce
+223,Athene noctua,pójdźka,5,Suszone owoce
+224,Surnia ulula,sowa jarzębata,5,Suszone owoce
+225,Glaucidium passerinum,sóweczka,5,Suszone owoce
+226,Otus scops,syczek,5,Suszone owoce
+227,Asio flammeus,uszatka błotna,5,Suszone owoce
+228,Asio otus,uszatka,5,Suszone owoce
+229,Bubo scandiacus,puchacz śnieżny,5,Suszone owoce
+230,Bubo bubo,puchacz,5,Suszone owoce
+231,Strix aluco,puszczyk,5,Suszone owoce
+232,Strix uralensis,puszczyk uralski,5,Suszone owoce
+233,Strix nebulosa,puszczyk mszarny,5,Suszone owoce
+234,Pandion haliaetus,rybołów,5,Suszone owoce
+235,Elanus caeruleus,kaniuk,5,Suszone owoce
+236,Gypaetus barbatus,orłosęp,5,Suszone owoce
+237,Neophron percnopterus,ścierwnik,5,Suszone owoce
+238,Pernis apivorus,trzmielojad,5,Suszone owoce
+239,Aegypius monachus,sęp kasztanowaty,5,Suszone owoce
+240,Gyps fulvus,sęp płowy,5,Suszone owoce
+241,Circaetus gallicus,gadożer,5,Suszone owoce
+242,Clanga clanga,orlik grubodzioby,5,Suszone owoce
+243,Clanga pomarina,orlik krzykliwy,5,Suszone owoce
+244,Hieraaetus pennatus,orzełek,5,Suszone owoce
+245,Aquila nipalensis,orzeł stepowy,5,Suszone owoce
+246,Aquila heliaca,orzeł cesarski,5,Suszone owoce
+247,Aquila chrysaetos,orzeł przedni,5,Suszone owoce
+248,Aquila fasciata,orzeł południowy,5,Suszone owoce
+249,Tachyspiza brevipes,krogulec krótkonogi,5,Suszone owoce
+250,Accipiter nisus,krogulec,5,Suszone owoce
+251,Astur gentilis,jastrząb,6,Słonecznik
+252,Circus macrourus,błotniak stepowy,6,Słonecznik
+253,Circus cyaneus,błotniak zbożowy,6,Słonecznik
+254,Circus pygargus,błotniak łąkowy,6,Słonecznik
+255,Circus aeruginosus,błotniak stawowy,6,Słonecznik
+256,Milvus milvus,kania ruda,6,Słonecznik
+257,Milvus migrans,kania czarna,6,Słonecznik
+258,Haliaeetus leucoryphus,bielik wschodni,6,Słonecznik
+259,Haliaeetus albicilla,bielik,6,Słonecznik
+260,Buteo lagopus,myszołów włochaty,6,Słonecznik
+261,Buteo buteo,myszołów,6,Słonecznik
+262,Buteo rufinus,kurhannik,6,Słonecznik
+263,Upupa epops,dudek,6,Słonecznik
+264,Coracias garrulus,kraska,6,Słonecznik
+265,Merops apiaster,żołna,6,Słonecznik
+266,Alcedo atthis,zimorodek,6,Słonecznik
+267,Ceryle rudis,rybaczek srokaty,6,Słonecznik
+268,Jynx torquilla,krętogłów,6,Słonecznik
+269,Picus canus,dzięcioł zielonosiwy,6,Słonecznik
+270,Picus viridis,dzięcioł zielony,6,Słonecznik
+271,Dryocopus martius,dzięcioł czarny,6,Słonecznik
+272,Picoides tridactylus,dzięcioł trójpalczasty,6,Słonecznik
+273,Dendrocoptes medius,dzięcioł średni,6,Słonecznik
+274,Dendrocopos leucotos,dzięcioł białogrzbiety,6,Słonecznik
+275,Dendrocopos major,dzięcioł duży,6,Słonecznik
+276,Dendrocopos syriacus,dzięcioł białoszyi,6,Słonecznik
+277,Dryobates minor,dzięciołek,6,Słonecznik
+278,Falco naumanni,pustułeczka,6,Słonecznik
+279,Falco tinnunculus,pustułka,6,Słonecznik
+280,Falco vespertinus,kobczyk,6,Słonecznik
+281,Falco columbarius,drzemlik,6,Słonecznik
+282,Falco eleonorae,sokół skalny,6,Słonecznik
+283,Falco subbuteo,kobuz,6,Słonecznik
+284,Falco peregrinus,sokół wędrowny,6,Słonecznik
+285,Falco biarmicus,raróg górski,6,Słonecznik
+286,Falco rusticolus,białozór,6,Słonecznik
+287,Falco cherrug,raróg,6,Słonecznik
+288,Vireo olivaceus,wireonek czerwonooki,6,Słonecznik
+289,Oriolus oriolus,wilga,6,Słonecznik
+290,Lanius excubitor,srokosz,6,Słonecznik
+291,Lanius borealis,srokosz północny,6,Słonecznik
+292,Lanius minor,dzierzba czarnoczelna,6,Słonecznik
+293,Lanius senator,dzierzba rudogłowa,6,Słonecznik
+294,Lanius isabellinus,dzierzba pustynna,6,Słonecznik
+295,Lanius collurio,gąsiorek,6,Słonecznik
+296,Lanius phoenicuroides,dzierzba rdzawosterna,6,Słonecznik
+297,Pyrrhocorax graculus,wieszczek,6,Słonecznik
+298,Perisoreus infaustus,sójka syberyjska,6,Słonecznik
+299,Garrulus glandarius,sójka,6,Słonecznik
+300,Pica pica,sroka,6,Słonecznik
+301,Nucifraga caryocatactes,orzechówka,7,Proso
+302,Coloeus monedula,kawka,7,Proso
+303,Corvus frugilegus,gawron,7,Proso
+304,Corvus corax,kruk,7,Proso
+305,Corvus corone,wrona,7,Proso
+306,Remiz pendulinus,remiz,7,Proso
+307,Cyanistes caeruleus,modraszka,7,Proso
+308,Cyanistes cyanus,sikora lazurowa,7,Proso
+309,Parus major,bogatka,7,Proso
+310,Periparus ater,sosnówka,7,Proso
+311,Lophophanes cristatus,czubatka,7,Proso
+312,Poecile palustris,sikora uboga,7,Proso
+313,Poecile montanus,czarnogłówka,7,Proso
+314,Panurus biarmicus,wąsatka,7,Proso
+315,Lullula arborea,lerka,7,Proso
+316,Alauda leucoptera,skowronek białoskrzydły,7,Proso
+317,Alauda arvensis,skowronek,7,Proso
+318,Galerida cristata,dzierlatka,7,Proso
+319,Eremophila alpestris,górniczek,7,Proso
+320,Calandrella brachydactyla,skowrończyk krótkopalcowy,7,Proso
+321,Melanocorypha bimaculata,kalandra dwuplamista,7,Proso
+322,Melanocorypha yeltoniensis,kalandra czarna,7,Proso
+323,Melanocorypha calandra,kalandra szara,7,Proso
+324,Hippolais icterina,zaganiacz,7,Proso
+325,Hippolais polyglotta,zaganiacz szczebiotliwy,7,Proso
+326,Iduna rama,zaganiacz afgański,7,Proso
+327,Iduna caligata,zaganiacz mały,7,Proso
+328,Iduna pallida,zaganiacz blady,7,Proso
+329,Acrocephalus schoenobaenus,rokitniczka,7,Proso
+330,Acrocephalus paludicola,wodniczka,7,Proso
+331,Acrocephalus melanopogon,tamaryszka,7,Proso
+332,Acrocephalus agricola,trzcinniczek kaspijski,7,Proso
+333,Acrocephalus dumetorum,zaroślówka,7,Proso
+334,Acrocephalus palustris,łozówka,7,Proso
+335,Acrocephalus scirpaceus,trzcinniczek,7,Proso
+336,Acrocephalus arundinaceus,trzciniak,7,Proso
+337,Helopsaltes certhiola,świerszczak melodyjny,7,Proso
+338,Locustella fluviatilis,strumieniówka,7,Proso
+339,Locustella luscinioides,brzęczka,7,Proso
+340,Locustella naevia,świerszczak,7,Proso
+341,Riparia riparia,brzegówka,7,Proso
+342,Hirundo rustica,dymówka,7,Proso
+343,Delichon urbicum,oknówka,7,Proso
+344,Cecropis rufula,jaskółka śródziemnomorska,7,Proso
+345,Aegithalos caudatus,raniuszek,7,Proso
+346,Cettia cetti,wierzbówka,7,Proso
+347,Phylloscopus sibilatrix,świstunka leśna,7,Proso
+348,Phylloscopus bonelli,świstunka górska,7,Proso
+349,Phylloscopus inornatus,świstunka żółtawa,7,Proso
+350,Phylloscopus humei,świstunka ałtajska,7,Proso
+351,Phylloscopus proregulus,świstunka złotawa,8,Kule tłuszczowe
+352,Phylloscopus schwarzi,świstunka grubodzioba,8,Kule tłuszczowe
+353,Phylloscopus fuscatus,świstunka brunatna,8,Kule tłuszczowe
+354,Phylloscopus trochilus,piecuszek,8,Kule tłuszczowe
+355,Phylloscopus ibericus,świstunka iberyjska,8,Kule tłuszczowe
+356,Phylloscopus collybita,pierwiosnek,8,Kule tłuszczowe
+357,Phylloscopus trochiloides,wójcik,8,Kule tłuszczowe
+358,Phylloscopus borealis,świstunka północna,8,Kule tłuszczowe
+359,Sylvia borin,gajówka,8,Kule tłuszczowe
+360,Sylvia atricapilla,kapturka,8,Kule tłuszczowe
+361,Curruca nisoria,jarzębatka,8,Kule tłuszczowe
+362,Curruca curruca,piegża,8,Kule tłuszczowe
+363,Curruca mystacea,pokrzewka kaspijska,8,Kule tłuszczowe
+364,Curruca communis,cierniówka,8,Kule tłuszczowe
+365,Curruca melanocephala,pokrzewka aksamitna,8,Kule tłuszczowe
+366,Curruca iberiae,pokrzewka iberyjska,8,Kule tłuszczowe
+367,Curruca cantillans,pokrzewka wąsata,8,Kule tłuszczowe
+368,Bombycilla garrulus,jemiołuszka,8,Kule tłuszczowe
+369,Regulus regulus,mysikrólik,8,Kule tłuszczowe
+370,Regulus ignicapilla,zniczek,8,Kule tłuszczowe
+371,Tichodroma muraria,pomurnik,8,Kule tłuszczowe
+372,Sitta europaea,kowalik,8,Kule tłuszczowe
+373,Certhia familiaris,pełzacz leśny,8,Kule tłuszczowe
+374,Certhia brachydactyla,pełzacz ogrodowy,8,Kule tłuszczowe
+375,Troglodytes troglodytes,strzyżyk,8,Kule tłuszczowe
+376,Sturnus unicolor,szpak jednobarwny,8,Kule tłuszczowe
+377,Sturnus vulgaris,szpak,8,Kule tłuszczowe
+378,Pastor roseus,pasterz,8,Kule tłuszczowe
+379,Cinclus cinclus,pluszcz,8,Kule tłuszczowe
+380,Zoothera aurea,drozdoń tajgowy,8,Kule tłuszczowe
+381,Geokichla sibirica,drozdaczek ciemny,8,Kule tłuszczowe
+382,Turdus viscivorus,paszkot,8,Kule tłuszczowe
+383,Turdus philomelos,śpiewak,8,Kule tłuszczowe
+384,Turdus iliacus,droździk,8,Kule tłuszczowe
+385,Turdus merula,kos,8,Kule tłuszczowe
+386,Turdus pilaris,kwiczoł,8,Kule tłuszczowe
+387,Turdus torquatus,drozd obrożny,8,Kule tłuszczowe
+388,Turdus naumanni,drozd rdzawy,8,Kule tłuszczowe
+389,Turdus eunomus,drozd rdzawoskrzydły,8,Kule tłuszczowe
+390,Turdus ruficollis,drozd rdzawogardły,8,Kule tłuszczowe
+391,Turdus atrogularis,drozd czarnogardły,8,Kule tłuszczowe
+392,Turdus obscurus,drozd oliwkowy,8,Kule tłuszczowe
+393,Muscicapa striata,muchołówka szara,8,Kule tłuszczowe
+394,Erithacus rubecula,rudzik,8,Kule tłuszczowe
+395,Luscinia megarhynchos,słowik rdzawy,8,Kule tłuszczowe
+396,Luscinia luscinia,słowik szary,8,Kule tłuszczowe
+397,Luscinia svecica,podróżniczek,8,Kule tłuszczowe
+398,Larvivora sibilans,słowik syberyjski,8,Kule tłuszczowe
+399,Ficedula parva,muchołówka mała,8,Kule tłuszczowe
+400,Ficedula albicollis,muchołówka białoszyja,8,Kule tłuszczowe
+401,Ficedula hypoleuca,muchołówka żałobna,9,Orzechy
+402,Tarsiger cyanurus,modraczek,9,Orzechy
+403,Phoenicurus ochruros,kopciuszek,9,Orzechy
+404,Phoenicurus phoenicurus,pleszka,9,Orzechy
+405,Monticola saxatilis,nagórnik,9,Orzechy
+406,Saxicola rubetra,pokląskwa,9,Orzechy
+407,Saxicola maurus,kląskawka syberyjska,9,Orzechy
+408,Saxicola rubicola,kląskawka,9,Orzechy
+409,Oenanthe deserti,białorzytka pustynna,9,Orzechy
+410,Oenanthe hispanica,białorzytka rdzawa,9,Orzechy
+411,Oenanthe pleschanka,białorzytka pstra,9,Orzechy
+412,Oenanthe oenanthe,białorzytka,9,Orzechy
+413,Oenanthe isabellina,białorzytka płowa,9,Orzechy
+414,Oenanthe leucopyga,białorzytka saharyjska,9,Orzechy
+415,Prunella collaris,płochacz halny,9,Orzechy
+416,Prunella atrogularis,płochacz czarnogardły,9,Orzechy
+417,Prunella modularis,pokrzywnica,9,Orzechy
+418,Prunella montanella,płochacz syberyjski,9,Orzechy
+419,Petronia petronia,wróbel skalny,9,Orzechy
+420,Montifringilla nivalis,śnieżka,9,Orzechy
+421,Passer montanus,mazurek,9,Orzechy
+422,Passer domesticus,wróbel,9,Orzechy
+423,Motacilla cinerea,pliszka górska,9,Orzechy
+424,Motacilla flava,pliszka żółta,9,Orzechy
+425,Motacilla citreola,pliszka cytrynowa,9,Orzechy
+426,Motacilla tschutschensis,pliszka syberyjska,9,Orzechy
+427,Motacilla alba,pliszka siwa,9,Orzechy
+428,Anthus godlewskii,świergotek stepowy,9,Orzechy
+429,Anthus campestris,świergotek polny,9,Orzechy
+430,Anthus richardi,świergotek szponiasty,9,Orzechy
+431,Anthus trivialis,świergotek drzewny,9,Orzechy
+432,Anthus hodgsoni,świergotek tajgowy,9,Orzechy
+433,Anthus cervinus,świergotek rdzawogardły,9,Orzechy
+434,Anthus pratensis,świergotek łąkowy,9,Orzechy
+435,Anthus japonicus,świergotek syberyjski,9,Orzechy
+436,Anthus petrosus,świergotek nadmorski,9,Orzechy
+437,Anthus spinoletta,siwerniak,9,Orzechy
+438,Fringilla montifringilla,jer,9,Orzechy
+439,Fringilla coelebs,zięba,9,Orzechy
+440,Coccothraustes coccothraustes,grubodziób,9,Orzechy
+441,Carpodacus erythrinus,dziwonia,9,Orzechy
+442,Pinicola enucleator,łuskowiec,9,Orzechy
+443,Pyrrhula pyrrhula,gil,9,Orzechy
+444,Bucanetes githagineus,gilak pustynny,9,Orzechy
+445,Chloris chloris,dzwoniec,9,Orzechy
+446,Linaria flavirostris,rzepołuch,9,Orzechy
+447,Linaria cannabina,makolągwa,9,Orzechy
+448,Acanthis flammea,czeczotka,9,Orzechy
+449,Loxia leucoptera,krzyżodziób modrzewiowy,9,Orzechy
+450,Loxia pytyopsittacus,krzyżodziób sosnowy,9,Orzechy
+451,Loxia curvirostra,krzyżodziób świerkowy,10,Suszone owoce
+452,Carduelis citrinella,osetnik,10,Suszone owoce
+453,Carduelis carduelis,szczygieł,10,Suszone owoce
+454,Serinus serinus,kulczyk,10,Suszone owoce
+455,Spinus spinus,czyż,10,Suszone owoce
+456,Plectrophenax nivalis,śnieguła,10,Suszone owoce
+457,Calcarius lapponicus,poświerka,10,Suszone owoce
+458,Emberiza schoeniclus,potrzos,10,Suszone owoce
+459,Emberiza chrysophrys,trznadel złotobrewy,10,Suszone owoce
+460,Emberiza aureola,trznadel złotawy,10,Suszone owoce
+461,Emberiza pusilla,trznadelek,10,Suszone owoce
+462,Emberiza rustica,trznadel czubaty,10,Suszone owoce
+463,Emberiza spodocephala,trznadel szarogłowy,10,Suszone owoce
+464,Emberiza melanocephala,trznadel czarnogłowy,10,Suszone owoce
+465,Emberiza bruniceps,trznadel rudogłowy,10,Suszone owoce
+466,Emberiza calandra,potrzeszcz,10,Suszone owoce
+467,Emberiza cia,głuszek,10,Suszone owoce
+468,Emberiza hortulana,ortolan,10,Suszone owoce
+469,Emberiza cirlus,cierlik,10,Suszone owoce
+470,Emberiza leucocephalos,trznadel białogłowy,10,Suszone owoce
+471,Emberiza citrinella,trznadel,10,Suszone owoce
+472,Junco hyemalis,junko,10,Suszone owoce
+473,Passerculus sandwichensis,bagiennik żółtobrewy,10,Suszone owoce
