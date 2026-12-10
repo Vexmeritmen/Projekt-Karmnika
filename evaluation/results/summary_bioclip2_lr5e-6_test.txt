@@ -1,0 +1,10 @@
+
+=== ..\vit_finetuning\runs\bioclip2_lr5e-6\predictions_test.csv ===
+photos: 21063   species: 473
+top-1: 88.7%   top-5: 97.2%   macro-F1: 0.887
+  tier 1: top-1 88.9%   top-5 97.1%   macro-F1 0.887   (photos 13157, species 293)
+  tier 2: top-1 87.7%   top-5 97.0%   macro-F1 0.884   (photos 4289, species 96)
+  tier 3: top-1 89.0%   top-5 97.7%   macro-F1 0.889   (photos 3617, species 84)
+  Poland (n=227, 132 species):
+    top-1 86.8%  (95% CI 81.8%-90.6%)
+    top-5 94.3%  (95% CI 90.4%-96.6%)
